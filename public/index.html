@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio – Matías San Martín</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="logo">MS</div>
+      <div class="header-text">
+        <h1>Matías San Martín</h1>
+        <p class="tagline">Estudiante de Programación Web</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#inicio"    data-page="inicio">Inicio</a>
+      <a href="#sobre-mi"  data-page="sobre-mi">Sobre mí</a>
+      <a href="#habilidades" data-page="habilidades">Habilidades</a>
+      <a href="#proyectos" data-page="proyectos">Proyectos</a>
+      <a href="#contacto"  data-page="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ───── INICIO ───── -->
+    <section id="inicio" class="page active">
+      <div class="hero">
+        <div class="hero-avatar">MSM</div>
+        <h2>¡Hola! Soy Matías 👋</h2>
+        <p>Estudiante de Programación Web apasionado por crear soluciones digitales. Aquí encontrarás mis proyectos, habilidades y cómo contactarme.</p>
+        <button class="btn-primary" onclick="irA('proyectos')">Ver mis proyectos</button>
+        <button class="btn-secondary" onclick="irA('contacto')">Contáctame</button>
+      </div>
+    </section>
+
+    <!-- ───── SOBRE MÍ ───── -->
+    <section id="sobre-mi" class="page">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="about-icon">🎓</span>
+          <h3>Educación</h3>
+          <p>Actualmente cursando Programación Web en el Instituto Profesional. Enfocado en el desarrollo de aplicaciones modernas con JavaScript, Node.js y bases de datos.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">💡</span>
+          <h3>Intereses</h3>
+          <p>Me interesa el desarrollo fullstack, la creación de interfaces intuitivas y la conexión de aplicaciones con bases de datos relacionales.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">🎯</span>
+          <h3>Objetivo</h3>
+          <p>Obtener mi primera práctica profesional en una empresa de tecnología donde pueda aplicar y seguir desarrollando mis habilidades técnicas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───── HABILIDADES ───── -->
+    <section id="habilidades" class="page">
+      <h2 class="section-title">Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-icon">🌐</span><span>HTML5</span></div>
+        <div class="skill-item"><span class="skill-icon">🎨</span><span>CSS3</span></div>
+        <div class="skill-item"><span class="skill-icon">⚡</span><span>JavaScript</span></div>
+        <div class="skill-item"><span class="skill-icon">🟢</span><span>Node.js</span></div>
+        <div class="skill-item"><span class="skill-icon">🚀</span><span>Express.js</span></div>
+        <div class="skill-item"><span class="skill-icon">🗄️</span><span>MySQL</span></div>
+        <div class="skill-item"><span class="skill-icon">🐙</span><span>GitHub</span></div>
+        <div class="skill-item"><span class="skill-icon">💻</span><span>VS Code</span></div>
+      </div>
+    </section>
+
+    <!-- ───── PROYECTOS ───── -->
+    <section id="proyectos" class="page">
+      <h2 class="section-title">Mis Proyectos</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🛒</span>
+            <span class="project-tag">Fullstack</span>
+          </div>
+          <h3>Sistema de Ventas</h3>
+          <p>Aplicación web para registrar y gestionar productos, clientes y ventas. Permite agregar, editar y eliminar registros con persistencia en base de datos.</p>
+          <div class="tech-tags">
+            <span class="tech">HTML</span>
+            <span class="tech">CSS</span>
+            <span class="tech">JavaScript</span>
+            <span class="tech">Node.js</span>
+            <span class="tech">MySQL</span>
+          </div>
+          <a class="project-link" href="#" onclick="mostrarAlerta('Repositorio próximamente disponible', 'info'); return false;">Ver proyecto →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">✅</span>
+            <span class="project-tag">Frontend</span>
+          </div>
+          <h3>Gestor de Tareas</h3>
+          <p>Aplicación para organizar tareas académicas y personales. Permite crear, marcar como completadas y eliminar tareas con almacenamiento local.</p>
+          <div class="tech-tags">
+            <span class="tech">HTML</span>
+            <span class="tech">CSS</span>
+            <span class="tech">JavaScript</span>
+          </div>
+          <a class="project-link" href="#" onclick="mostrarAlerta('Repositorio próximamente disponible', 'info'); return false;">Ver proyecto →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">📊</span>
+            <span class="project-tag">Backend</span>
+          </div>
+          <h3>API REST de Estudiantes</h3>
+          <p>API REST desarrollada con Node.js y Express para gestionar información de estudiantes. Incluye operaciones CRUD completas y validación de datos.</p>
+          <div class="tech-tags">
+            <span class="tech">Node.js</span>
+            <span class="tech">Express</span>
+            <span class="tech">MySQL</span>
+            <span class="tech">REST API</span>
+          </div>
+          <a class="project-link" href="#" onclick="mostrarAlerta('Repositorio próximamente disponible', 'info'); return false;">Ver proyecto →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ───── CONTACTO ───── -->
+    <section id="contacto" class="page">
+      <h2 class="section-title">Contacto</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>¿Hablamos?</h3>
+          <p>Estoy disponible para prácticas profesionales, colaboraciones o simplemente para intercambiar ideas sobre tecnología.</p>
+          <div class="contact-detail"><span>📧</span> matias.sanmartin@email.com</div>
+          <div class="contact-detail"><span>🐙</span> github.com/matias-sanmartin</div>
+          <div class="contact-detail"><span>📍</span> Santiago, Chile</div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com">
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Enviar mensaje ✉️</button>
+        </form>
+
+        <div id="alerta" class="alerta"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Matías San Martín · Programación Web · Hecho con HTML, CSS, JS y Node.js</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
